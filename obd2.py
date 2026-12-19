@@ -1,0 +1,2 @@
+PROTOCOLOS=["ISO15765-4 CAN","ISO14230-4 KWP","ISO9141-2","SAE J1850 PWM","SAE J1850 VPW"]
+def conectar(protocolo): return protocolo in PROTOCOLOS
